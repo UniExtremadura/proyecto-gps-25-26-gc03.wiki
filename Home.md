@@ -1,8 +1,8 @@
 # Proyecto GPS & ASEE 2025/2026
 
-**Bienvenidos a la wiki oficial del proyecto de GPS & ASEE del GC03.**
+**Bienvenidos a la wiki oficial del proyecto de GPS & ASEE del GC03. 🦅**
 
-<img width="1280" height="640" alt="Estandarte MusicFly" src="https://github.com/user-attachments/assets/2a842446-c01f-431f-aa25-8952f7ec98d1" />
+<img width="713" height="357" alt="Estandarte MusicFly." src="https://github.com/user-attachments/assets/cc902997-2017-4066-a4d1-b8b4fd5aa971" />
 
 ## Índice de prácticas realizadas.
 
