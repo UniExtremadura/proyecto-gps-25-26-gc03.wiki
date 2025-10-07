@@ -1,10 +1,10 @@
-# Proyecto GPS & ASEE 2025/2026
+# 🦅 Proyecto GPS & ASEE 2025/2026
 
-**Bienvenidos a la wiki oficial del proyecto de GPS & ASEE del GC03. 🦅**
+**Bienvenidos a la wiki oficial del proyecto de GPS & ASEE del GC03.**
 
 <img width="713" height="357" alt="Estandarte MusicFly." src="https://github.com/user-attachments/assets/cc902997-2017-4066-a4d1-b8b4fd5aa971" />
 
-## Índice de prácticas realizadas.
+## 🗂️ Índice de prácticas realizadas.
 
 * [Práctica 0: Team Charter.](https://github.com/UniExtremadura/proyecto-gps-25-26-gc03/wiki/Team-Charter.)
 * [Práctica 1: Desarrollo del backlog](https://github.com/UniExtremadura/proyecto-gps-25-26-gc03/wiki/Product-backlog)
