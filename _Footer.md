@@ -1,0 +1,1 @@
+© Un proyecto académico ficticio del GC03. 
