@@ -1,4 +1,4 @@
-# 🦅 Proyecto GPS & ASEE 2025/2026
+# 🦅 Proyecto GPS & ASEE 2025/2026.
 
 **Bienvenidos a la wiki oficial del proyecto de GPS & ASEE del GC03.**
 
