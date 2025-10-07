@@ -1,4 +1,4 @@
-# Definición de la empresa de desarrollo software
+# 🏢 Definición de la empresa de desarrollo software
 
 **Nombre:** GC03
 
@@ -12,7 +12,7 @@
 
 ---
 
-# Definición del equipo de trabajo
+# 👥 Definición del equipo de trabajo
 
 El equipo de trabajo está compuesto por cinco miembros con roles definidos según la metodología SCRUM:
 
@@ -24,7 +24,7 @@ El equipo de trabajo está compuesto por cinco miembros con roles definidos seg�
 
 ---
 
-## Flujo de trabajo interno
+## 🔄 Flujo de trabajo interno
 
 - Sprint de 1 semana (iteración cada miércoles).  
 - Daily meetings de 15 minutos para seguimiento del trabajo (o actualizaciones de estado por aplicaciones de mensajería si no es posible).  
@@ -34,7 +34,7 @@ El equipo de trabajo está compuesto por cinco miembros con roles definidos seg�
 
 ---
 
-# Definición del producto a desarrollar
+# 🎵 Definición del producto a desarrollar
 
 **Nombre del producto:** BandCamp
 
@@ -50,9 +50,9 @@ El equipo de trabajo está compuesto por cinco miembros con roles definidos seg�
 
 ---
 
-# Definición de los requisitos
+# 📋 Definición de los requisitos
 
-## Requisitos funcionales
+## ⚙️ Requisitos funcionales
 
 | Requisito | Descripción |
 |-----------|------------|
@@ -92,7 +92,7 @@ El equipo de trabajo está compuesto por cinco miembros con roles definidos seg�
 
 ---
 
-## Requisitos no funcionales
+## 🧱 Requisitos no funcionales
 
 - **Rendimiento:** Soportar número alto de usuarios concurrentes sin degradar la experiencia.  
 - **Seguridad:** Todas las comunicaciones cifradas (HTTPS), contraseñas y datos almacenados según LGPD.  
@@ -104,13 +104,13 @@ El equipo de trabajo está compuesto por cinco miembros con roles definidos seg�
 
 ---
 
-# Modelo de proceso de desarrollo
+# 🧩 Modelo de proceso de desarrollo
 
 **Metodología:** SCRUM, por su adaptabilidad, iteraciones cortas y trazabilidad del proceso para evaluación académica.
 
 ---
 
-# Proceso de desarrollo
+# 🚀 Proceso de desarrollo
 
 - Sprint de 2 semanas con planificación, daily, revisión y retrospectiva.  
 - Documentación de actas previas y decisiones técnicas.  
@@ -119,7 +119,7 @@ El equipo de trabajo está compuesto por cinco miembros con roles definidos seg�
 
 ---
 
-# Priorización de los requisitos
+# 🎯 Priorización de los requisitos
 
 **Método MoSCoW:**  
 
@@ -130,7 +130,7 @@ El equipo de trabajo está compuesto por cinco miembros con roles definidos seg�
 
 ---
 
-# Estimación del esfuerzo del equipo
+# ⏱️ Estimación del esfuerzo del equipo
 
 Para estimar el número de sprints necesarios para completar el proyecto, utilizamos la siguiente información:
 
@@ -142,7 +142,7 @@ La fórmula general para calcular el número de sprints es:
 ```math
 Número de sprints = \left\lceil \frac{\text{Total de puntos de historia (SP)}}{\text{Velocidad del equipo (SP por sprint)}} \right\rceil
 ```
-# Estimación del número de sprints
+# 📆 Estimación del número de sprints
 
 Es decir, el número total de sprints sería de **6 sprints**, algo que no es compatible con el tiempo propuesto estimado por contrato.  
 Esto conllevará a que el equipo requiera aproximadamente el **doble de esfuerzo** para reducir el proyecto a 3 sprints sin alterar la valoración de cada historia de usuario.  
@@ -153,7 +153,7 @@ Número de sprints = \left\lceil \frac{127}{x} \right\rceil
 \approx 3 \xrightarrow{\text{Si x es 42 }} \left\lceil \frac{127}{42} \right\rceil \approx 3
 ```
 
-# Estimación del proyecto
+# 💰 Estimación del proyecto
 
 - **Esfuerzo total:** 45 horas (3 semanas × 15 h × 5 personas)
 - **Coste medio por hora:** 40 € × persona
@@ -162,7 +162,7 @@ Número de sprints = \left\lceil \frac{127}{x} \right\rceil
 
 ---
 
-# Planificación del proyecto
+# 🗓️ Planificación del proyecto
 
 | Sprint | Objetivo | Entregables |
 |--------|-----------|-------------|
@@ -175,7 +175,7 @@ Número de sprints = \left\lceil \frac{127}{x} \right\rceil
 
 ---
 
-# Cálculo del coste del proyecto
+# 📊 Cálculo del coste del proyecto
 
 | Rol | % del tiempo | Coste estimado |
 |------|---------------|----------------|
