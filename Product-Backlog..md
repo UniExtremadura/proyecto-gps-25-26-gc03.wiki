@@ -112,7 +112,7 @@ El equipo de trabajo está compuesto por cinco miembros con roles definidos seg�
 
 # 🚀 Proceso de desarrollo
 
-- Sprint de 2 semanas con planificación, daily, revisión y retrospectiva.  
+- Sprint de 1 semana con planificación, reuniones diarias (si es posible, sustituibles por conversaciones mediante plataformas de mensajería consensuadas), revisión y retrospectiva.  
 - Documentación de actas previas y decisiones técnicas.  
 - Gestión de tareas mediante tablero Kanban.  
 - Integración continua y despliegues automáticos.
