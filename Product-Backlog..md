@@ -166,12 +166,10 @@ Número de sprints = \left\lceil \frac{127}{x} \right\rceil
 
 | Sprint | Objetivo | Entregables |
 |--------|-----------|-------------|
-| 1 | **Módulo de usuarios** | Registro y gestión de perfil de usuario (HU1), Visualización de términos y FAQ (HU17), Verificación de edad y control básico de pagos (HU16 parte) |
-| 2 | **Módulo de artistas** | Registro y gestión de perfil de artista (HU2), Subida y gestión de contenido digital (HU3) |
-| 3 | **Módulo de compra** | Compra de contenido digital (HU4), Compra de productos físicos y devoluciones (HU5), Carrito de compras y favoritos (HU7) |
-| 4 | **Módulo de interacción** | Reproducción previa y vista de información (HU6), Búsqueda y filtrado de contenido (HU8), Seguimiento y notificaciones (HU9), Sistema de retroalimentación (HU10) |
-| 5 | **Módulo avanzado de experiencia** | Experiencia personalizada (HU11), Sistema de suscripción premium (HU12) |
-| 6 | **Módulo de administración y expansión** | Gestión de ingresos y discográfica (HU13), Publicidad, patrocinio y eventos (HU14), API externa para usuarios avanzados (HU15), Control de pagos y verificación avanzada (HU16 restante) |
+| 1 | **Módulos base del sistema (usuarios y artistas)** | Registro y gestión de perfil de usuario (HU1), Registro y gestión de perfil de artista (HU2), Subida y gestión de contenido digital (HU3), Visualización de términos y FAQ (HU17), Verificación de edad y control básico de pagos (HU16 parte básica) |
+| 2 | **Módulos de interacción y compra** | Compra de contenido digital (HU4), Compra de productos físicos y devoluciones (HU5), Reproducción previa y vista de información (HU6), Carrito de compras y favoritos (HU7), Búsqueda y filtrado de contenido (HU8), Seguimiento y notificaciones (HU9), Sistema de retroalimentación (HU10) |
+| 3 | **Módulos avanzados y administrativos** | Experiencia personalizada (HU11), Sistema de suscripción premium (HU12), Gestión de ingresos y discográfica (HU13), Publicidad, patrocinio y eventos (HU14), API externa para usuarios avanzados (HU15), Control de pagos y verificación avanzada (HU16 parte final) |
+
 
 ---
 
