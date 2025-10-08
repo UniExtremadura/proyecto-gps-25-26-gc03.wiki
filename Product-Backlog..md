@@ -155,10 +155,10 @@ Número de sprints = \left\lceil \frac{127}{x} \right\rceil
 
 # 💰 Estimación del proyecto
 
-- **Esfuerzo total:** 45 horas (3 semanas × 15 h × 5 personas)
+- **Esfuerzo total:** 225 horas (3 semanas × 15 h × 5 personas)
 - **Coste medio por hora:** 40 € × persona
 - **Dietas y costes de desplazamiento:** 1.500 € (visita a Data Centers)
-- **Coste total estimado:** 16.500 € \([45 horas × 40 € + 1.500 €] × 5 personas\)
+- **Coste total estimado:** 16.500 € \(225 horas × 40 € + 1.500 €\)
 
 ---
 
