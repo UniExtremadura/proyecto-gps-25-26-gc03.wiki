@@ -36,9 +36,9 @@ El equipo de trabajo está compuesto por cinco miembros con roles definidos seg�
 
 # 🎵 Definición del producto a desarrollar
 
-**Nombre del producto:** BandCamp
+**Nombre del producto:** MusicFly
 
-**Resumen:** BandCamp es una plataforma web que permite a artistas independientes subir, vender y promocionar su contenido musical y merchandising. Los usuarios pueden adquirir productos digitales y físicos, seguir a sus artistas favoritos y recibir recomendaciones personalizadas.
+**Resumen:** MusicFly es una plataforma web basada en BandCamp, que permite a artistas independientes subir, vender y promocionar su contenido musical y merchandising. Los usuarios pueden adquirir productos digitales y físicos, seguir a sus artistas favoritos y recibir recomendaciones personalizadas.
 
 **Tecnologías previstas:**
 
