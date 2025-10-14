@@ -226,6 +226,45 @@ Número de sprints = \left\lceil \frac{127}{x} \right\rceil
 
 ---
 
+# Viabilidad
+## Viabilidad General
+
+Tras realizar un estudio sobre la duración que tiene cada sprint y las horas que va trabajar cada persona, se ha podido llegar al resultado que se puede observar a continuación:
+
+<img width="729" height="409" alt="Captura sprints" src="https://github.com/user-attachments/assets/b01f563c-013b-4d7c-9042-5e9d8ebba0db" />
+
+En esta gráfica se puede observar que en el **Sprint 1** cada persona va a trabajar unas 37 horas, en el **Sprint 2** unas 29 horas y en el **Sprint 3** se trabajarán 38 horas por persona
+
+
+## Viabilidad por rol
+
+También cabe descatacar la viabilidad por rol, para ello con el uso de **ProjectLibre**. 
+Las líneas negras representan el periodo de disponibilidad del recurso, mientras que el área verde muestra la carga de trabajo prevista para el rol en esas fechas. Cuando el área verde se mantiene por debajo de la línea negra, significa que la asignación es adecuada y que el trabajo planificado es realizable.
+
+Pablo - Scrum Master: 
+
+![Pablo](https://github.com/user-attachments/assets/9866a801-f3c2-45db-b26b-13cb13d56b1d)
+
+Samuel - Product Owner:
+
+![Samuel](https://github.com/user-attachments/assets/0127269d-d9d0-43ab-a09a-f7be44ec426c)
+
+Iván - Teach Lead:
+
+![Ivan](https://github.com/user-attachments/assets/c603d855-e1b9-4a6b-ac79-65c5ed6299e6)
+
+José Manuel - DevOps:
+
+![Jose Manuel](https://github.com/user-attachments/assets/a402f3aa-b10e-46b3-80b5-69fab018215a)
+
+Víctor - Developer:
+
+![Victor](https://github.com/user-attachments/assets/9b519dcc-ce9c-4f83-a38b-33f46b7554bd)
+
+
+
+
+
 # 📊 Cálculo del coste del proyecto
 
 | Rol | % del tiempo | Coste estimado |
