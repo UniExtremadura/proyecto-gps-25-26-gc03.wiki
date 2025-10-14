@@ -186,7 +186,7 @@ Número de sprints = \left\lceil \frac{127}{x} \right\rceil
 | HU9 | Seguimiento y notificaciones |
 | HU10 | Sistema de retroalimentación |
 
-## ÉPICA 3: Módulos avanzados y administrativos
+## ÉPICA 3: Módulos avanzados y administrativos [Tercer Sprint]
 
 | HU | Descripción |
 |----|--------------|
