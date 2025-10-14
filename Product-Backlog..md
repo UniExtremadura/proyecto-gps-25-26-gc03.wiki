@@ -106,7 +106,34 @@ El equipo de trabajo está compuesto por cinco miembros con roles definidos seg�
 
 # 🧩 Modelo de proceso de desarrollo
 
-**Metodología:** SCRUM, por su adaptabilidad, iteraciones cortas y trazabilidad del proceso para evaluación académica.
+## Metodología: SCRUM
+
+Se ha seleccionado la metodología **SCRUM** para la gestión del *Product Backlog* debido a sus múltiples ventajas en proyectos académicos y de desarrollo de software. A continuación, se presenta un desglose de sus características y beneficios:
+
+### 1. Adaptabilidad
+- SCRUM permite ajustar el desarrollo del producto de manera continua según los cambios en los requerimientos o prioridades.
+- Esta flexibilidad es ideal para entornos académicos, donde los objetivos pueden evolucionar durante el proyecto.
+
+### 2. Iteraciones cortas (*Sprints*)
+- El trabajo se organiza en ciclos temporales breves, llamados *sprints*.
+- Cada sprint entrega incrementos funcionales del producto, lo que facilita:
+  - Evaluación constante del progreso.
+  - Identificación temprana de problemas.
+  - Ajustes rápidos en la planificación.
+
+### 3. Trazabilidad del proceso
+- SCRUM proporciona un seguimiento detallado de todas las actividades a través de:
+  - **Daily Stand-ups**: reuniones cortas diarias para reportar avances y obstáculos.
+  - **Sprint Reviews**: revisión de los entregables al final de cada sprint.
+  - **Sprint Retrospectives**: análisis de lo que funcionó y lo que se puede mejorar.
+- Esta trazabilidad permite documentar y evaluar cada etapa del proyecto de manera sistemática, un factor clave para la evaluación académica.
+
+### 4. Gestión eficiente del Product Backlog
+- Cada elemento del backlog se prioriza y planifica dentro de los sprints.
+- SCRUM asegura que los elementos más importantes se desarrollen primero y que el equipo mantenga un enfoque claro y organizado.
+
+### Conclusión
+SCRUM combina **flexibilidad, transparencia y control**, proporcionando un marco de trabajo robusto para el desarrollo de productos, la gestión del backlog y la evaluación académica. Esta metodología facilita tanto la entrega incremental de funcionalidades como la mejora continua del proceso.
 
 ---
 
