@@ -182,10 +182,10 @@ Número de sprints = \left\lceil \frac{127}{x} \right\rceil
 
 # 💰 Estimación del proyecto
 
-- **Esfuerzo total:** 225 horas (3 semanas × 15 h × 5 personas)
+- **Esfuerzo total:** 105horas
 - **Coste medio por hora:** 40 € × persona
 - **Dietas y costes de desplazamiento:** 1.500 € (visita a Data Centers)
-- **Coste total estimado:** 16.500 € \(225 horas × 40 € + 1.500 €\)
+- **Coste total estimado:** 11.700€ \(105horas × 40 € + (1.500 × 5) €\)
 
 ---
 
@@ -230,10 +230,10 @@ Número de sprints = \left\lceil \frac{127}{x} \right\rceil
 
 | Rol | % del tiempo | Coste estimado |
 |------|---------------|----------------|
-| SCRUM Master | 10% | 900 € |
-| Product Owner | 15% | 1.350 € |
-| Tech Lead | 25% | 2.250 € |
-| DevOps | 20% | 1.800 € |
-| Developer | 30% | 2.700 € |
-| **Total** | **100%** | **9.000 €** |
+| SCRUM Master | 10% | 420 € |
+| Product Owner | 15% | 630 € |
+| Tech Lead | 25% | 1050 € |
+| DevOps | 20% | 840 € |
+| Developer | 30% | 1260 € |
+| **Total** | **100%** | **4200,02 €** |
 
