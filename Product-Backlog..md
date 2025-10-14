@@ -241,23 +241,23 @@ En esta gráfica se puede observar que en el **Sprint 1** cada persona va a trab
 También cabe descatacar la viabilidad por rol, para ello con el uso de **ProjectLibre**. 
 Las líneas negras representan el periodo de disponibilidad del recurso, mientras que el área verde muestra la carga de trabajo prevista para el rol en esas fechas. Cuando el área verde se mantiene por debajo de la línea negra, significa que la asignación es adecuada y que el trabajo planificado es realizable.
 
-Pablo - Scrum Master: 
+**Pablo - Scrum Master: **
 
 ![Pablo](https://github.com/user-attachments/assets/9866a801-f3c2-45db-b26b-13cb13d56b1d)
 
-Samuel - Product Owner:
+**Samuel - Product Owner:**
 
 ![Samuel](https://github.com/user-attachments/assets/0127269d-d9d0-43ab-a09a-f7be44ec426c)
 
-Iván - Teach Lead:
+**Iván - Teach Lead:**
 
 ![Ivan](https://github.com/user-attachments/assets/c603d855-e1b9-4a6b-ac79-65c5ed6299e6)
 
-José Manuel - DevOps:
+**José Manuel - DevOps:**
 
 ![Jose Manuel](https://github.com/user-attachments/assets/a402f3aa-b10e-46b3-80b5-69fab018215a)
 
-Víctor - Developer:
+**Víctor - Developer:**
 
 ![Victor](https://github.com/user-attachments/assets/9b519dcc-ce9c-4f83-a38b-33f46b7554bd)
 
