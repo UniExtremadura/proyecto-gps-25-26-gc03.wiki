@@ -230,10 +230,10 @@ Número de sprints = \left\lceil \frac{127}{x} \right\rceil
 
 | Rol | % del tiempo | Coste estimado |
 |------|---------------|----------------|
-| SCRUM Master | 10,48% | 440,02 € |
+| SCRUM Master | 10,48% | 440 € |
 | Product Owner | 17,14% | 720 € |
 | Tech Lead | 24,76% | 1040 € |
 | DevOps | 19,05% | 800 € |
 | Developer | 28,57% | 1200 € |
-| **Total** | **100%** | **4200,02 €** |
+| **Total** | **100%** | **4200 €** |
 
