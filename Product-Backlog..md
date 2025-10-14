@@ -164,27 +164,38 @@ Número de sprints = \left\lceil \frac{127}{x} \right\rceil
 
 # 🗓️ Planificación del proyecto
 
-| HU | Descripción | Sprint | Épica / Objetivo |
-|----|--------------|---------|-----------|
-| HU1 | Registro y gestión de perfil de usuario | 1 | **Módulos base del sistema (usuarios y artistas)** |
-| HU2 | Registro y gestión de perfil de artista | 1 | **Módulos base del sistema (usuarios y artistas)** |
-| HU3 | Subida y gestión de contenido digital | 1 | **Módulos base del sistema (usuarios y artistas)** |
-| HU17 | Visualización de términos y FAQ | 1 | **Módulos base del sistema (usuarios y artistas)** |
-| HU16 (parte básica) | Verificación de edad y control básico de pagos | 1 | **Módulos base del sistema (usuarios y artistas)** |
-| HU4 | Compra de contenido digital | 2 | **Módulos de interacción y compra** |
-| HU5 | Compra de productos físicos y devoluciones | 2 | **Módulos de interacción y compra** |
-| HU6 | Reproducción previa y vista de información | 2 | **Módulos de interacción y compra** |
-| HU7 | Carrito de compras y favoritos | 2 | **Módulos de interacción y compra** |
-| HU8 | Búsqueda y filtrado de contenido | 2 | **Módulos de interacción y compra** |
-| HU9 | Seguimiento y notificaciones | 2 | **Módulos de interacción y compra** |
-| HU10 | Sistema de retroalimentación | 2 | **Módulos de interacción y compra** |
-| HU11 | Experiencia personalizada | 3 | **Módulos avanzados y administrativos** |
-| HU12 | Sistema de suscripción premium | 3 | **Módulos avanzados y administrativos** |
-| HU13 | Gestión de ingresos y discográfica | 3 | **Módulos avanzados y administrativos** |
-| HU14 | Publicidad, patrocinio y eventos | 3 | **Módulos avanzados y administrativos** |
-| HU15 | API externa para usuarios avanzados | 3 | **Módulos avanzados y administrativos** |
-| HU16 (parte final) | Control de pagos y verificación avanzada | 3 | **Módulos avanzados y administrativos** |
+## ÉPICA 1: Módulos base del sistema (usuarios y artistas) [Primer Sprint]
 
+| HU | Descripción |
+|----|--------------|
+| HU1 | Registro y gestión de perfil de usuario |
+| HU2 | Registro y gestión de perfil de artista |
+| HU3 | Subida y gestión de contenido digital |
+| HU16 (parte básica) | Verificación de edad y control básico de pagos |
+| HU17 | Visualización de términos y FAQ |
+
+## ÉPICA 2: Módulos de interacción y compra [Segundo Sprint]
+
+| HU | Descripción |
+|----|--------------|
+| HU4 | Compra de contenido digital |
+| HU5 | Compra de productos físicos y devoluciones |
+| HU6 | Reproducción previa y vista de información |
+| HU7 | Carrito de compras y favoritos |
+| HU8 | Búsqueda y filtrado de contenido |
+| HU9 | Seguimiento y notificaciones |
+| HU10 | Sistema de retroalimentación |
+
+## ÉPICA 3: Módulos avanzados y administrativos
+
+| HU | Descripción |
+|----|--------------|
+| HU11 | Experiencia personalizada |
+| HU12 | Sistema de suscripción premium |
+| HU13 | Gestión de ingresos y discográfica |
+| HU14 | Publicidad, patrocinio y eventos |
+| HU15 | API externa para usuarios avanzados |
+| HU16 (parte final) | Control de pagos y verificación avanzada |
 
 ---
 
