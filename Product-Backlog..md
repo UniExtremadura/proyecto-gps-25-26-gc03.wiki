@@ -164,7 +164,7 @@ Número de sprints = \left\lceil \frac{127}{x} \right\rceil
 
 # 🗓️ Planificación del proyecto
 
-| HU | Descripción | Sprint | Objetivo |
+| HU | Descripción | Sprint | Épica / Objetivo |
 |----|--------------|---------|-----------|
 | HU1 | Registro y gestión de perfil de usuario | 1 | **Módulos base del sistema (usuarios y artistas)** |
 | HU2 | Registro y gestión de perfil de artista | 1 | **Módulos base del sistema (usuarios y artistas)** |
