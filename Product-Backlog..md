@@ -164,11 +164,26 @@ Número de sprints = \left\lceil \frac{127}{x} \right\rceil
 
 # 🗓️ Planificación del proyecto
 
-| Sprint | Objetivo | Entregables |
-|--------|-----------|-------------|
-| 1 | **Módulos base del sistema (usuarios y artistas)** | Registro y gestión de perfil de usuario (HU1), Registro y gestión de perfil de artista (HU2), Subida y gestión de contenido digital (HU3), Visualización de términos y FAQ (HU17), Verificación de edad y control básico de pagos (HU16 parte básica) |
-| 2 | **Módulos de interacción y compra** | Compra de contenido digital (HU4), Compra de productos físicos y devoluciones (HU5), Reproducción previa y vista de información (HU6), Carrito de compras y favoritos (HU7), Búsqueda y filtrado de contenido (HU8), Seguimiento y notificaciones (HU9), Sistema de retroalimentación (HU10) |
-| 3 | **Módulos avanzados y administrativos** | Experiencia personalizada (HU11), Sistema de suscripción premium (HU12), Gestión de ingresos y discográfica (HU13), Publicidad, patrocinio y eventos (HU14), API externa para usuarios avanzados (HU15), Control de pagos y verificación avanzada (HU16 parte final) |
+| HU | Descripción | Sprint | Objetivo |
+|----|--------------|---------|-----------|
+| HU1 | Registro y gestión de perfil de usuario | 1 | **Módulos base del sistema (usuarios y artistas)** |
+| HU2 | Registro y gestión de perfil de artista | 1 | **Módulos base del sistema (usuarios y artistas)** |
+| HU3 | Subida y gestión de contenido digital | 1 | **Módulos base del sistema (usuarios y artistas)** |
+| HU17 | Visualización de términos y FAQ | 1 | **Módulos base del sistema (usuarios y artistas)** |
+| HU16 (parte básica) | Verificación de edad y control básico de pagos | 1 | **Módulos base del sistema (usuarios y artistas)** |
+| HU4 | Compra de contenido digital | 2 | **Módulos de interacción y compra** |
+| HU5 | Compra de productos físicos y devoluciones | 2 | **Módulos de interacción y compra** |
+| HU6 | Reproducción previa y vista de información | 2 | **Módulos de interacción y compra** |
+| HU7 | Carrito de compras y favoritos | 2 | **Módulos de interacción y compra** |
+| HU8 | Búsqueda y filtrado de contenido | 2 | **Módulos de interacción y compra** |
+| HU9 | Seguimiento y notificaciones | 2 | **Módulos de interacción y compra** |
+| HU10 | Sistema de retroalimentación | 2 | **Módulos de interacción y compra** |
+| HU11 | Experiencia personalizada | 3 | **Módulos avanzados y administrativos** |
+| HU12 | Sistema de suscripción premium | 3 | **Módulos avanzados y administrativos** |
+| HU13 | Gestión de ingresos y discográfica | 3 | **Módulos avanzados y administrativos** |
+| HU14 | Publicidad, patrocinio y eventos | 3 | **Módulos avanzados y administrativos** |
+| HU15 | API externa para usuarios avanzados | 3 | **Módulos avanzados y administrativos** |
+| HU16 (parte final) | Control de pagos y verificación avanzada | 3 | **Módulos avanzados y administrativos** |
 
 
 ---
