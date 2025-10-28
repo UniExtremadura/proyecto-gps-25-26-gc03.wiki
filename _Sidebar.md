@@ -9,4 +9,5 @@
 * ✅ [GPS] Inicio de la Wiki oficial en GitHub. 
 * ✅ [GPS] Realización de la práctica 0: Team Charter. 
 * ✅ [GPS] Realización de la práctica 1: Proceso de Backlog.
+* ✅ [GPS] Realización de la práctica 2: Informe de Jira.
 
