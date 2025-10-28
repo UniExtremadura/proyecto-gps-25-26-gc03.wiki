@@ -6,6 +6,7 @@
 
 ## 🗂️ Índice de prácticas realizadas.
 
+* [Actas.](https://github.com/UniExtremadura/proyecto-gps-25-26-gc03/wiki/Actas)
 * [Práctica 0: Team Charter.](https://github.com/UniExtremadura/proyecto-gps-25-26-gc03/wiki/Team-Charter.)
 * [Práctica 1: Desarrollo del Backlog.](https://github.com/UniExtremadura/proyecto-gps-25-26-gc03/wiki/Product-Backlog.)
 * [Práctica 2: Informe de Jira.](https://github.com/UniExtremadura/proyecto-gps-25-26-gc03/wiki/Informe-Jira)
