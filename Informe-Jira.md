@@ -67,6 +67,24 @@ Se siguieron estos pasos principales:
 
 ---
 
+# Asignación de tareas en JIRA 🗂️
+
+La distribución de tareas en el entorno **JIRA** fue realizada siguiendo un proceso sistemático y coherente con las prácticas aplicadas durante la planificación inicial del proyecto en **Project Libre**. Desde el comienzo, se tuvo en cuenta la **disponibilidad individual** de cada miembro del equipo, asegurando la viabilidad tanto particular como colectiva del trabajo planificado 👥.
+
+Al transferir la planificación al entorno JIRA, se replicó la misma estructura de asignación definida en Project Libre. Cada tarea fue distribuida directamente entre los miembros del equipo respetando las **estimaciones de capacidad y disponibilidad** previamente calculadas, manteniendo la misma lógica de reparto y organización acordada durante el diseño de los sprints ⚡.
+
+Esta estrategia ha garantizado que el trabajo se asigne de manera eficiente, contribuyendo al **cumplimiento de plazos** y al desarrollo **ordenado y transparente** del proyecto ✅.  
+Al utilizar ambos sistemas de gestión en paralelo (Project Libre y JIRA), se logró asegurar la **coherencia entre planificación y ejecución real**, favoreciendo un seguimiento preciso y facilitando la revisión y ajuste en cada iteración 🔄.
+
+En definitiva, la asignación de tareas en JIRA se fundamenta en:  
+- Análisis riguroso de la **disponibilidad de recursos** 🧑‍💻  
+- Viabilidad **individual y grupal** 👥  
+- Adherencia a la **estrategia de sprints** diseñada previamente ⚡  
+
+Gracias a este enfoque y a la integración fluida de las plataformas, el desarrollo del proyecto se ha llevado a cabo de forma **eficiente y controlada** ✅.
+
+---
+
 # Análisis de informes de JIRA 📈
 
 - Durante el sprint se analiza periódicamente la **distribución de tareas** y la **carga de trabajo**  
@@ -84,4 +102,6 @@ Se siguieron estos pasos principales:
   - Planificar acciones de mejora 📌  
 
 ![WhatsApp Image 2025-10-28 at 18 08 56](https://github.com/user-attachments/assets/e196e952-9349-4233-b243-1fd6fd22b1e6)
+
+
 
