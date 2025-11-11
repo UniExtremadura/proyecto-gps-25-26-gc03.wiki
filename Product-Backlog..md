@@ -376,7 +376,7 @@ Para organizar y priorizar los requisitos del proyecto, que está planificado pa
 
 ---
 
-# Definition of Ready (DoR) y Definition of Done (DoD)
+# 🟢 Definition of Ready (DoR) y Definition of Done (DoD)
 
 ## Definition of Ready (DoR)
 
@@ -402,7 +402,7 @@ En este proyecto, una historia de usuario se considera *Done* cuando cumple con 
 
 ---
 
-# Estimación del esfuerzo del equipo
+# 📊 Estimación del esfuerzo del equipo
 
 Aplicando **Planning Poker** como método de estimación cooperativa, se valoraron todas las historias de usuario definidas por el Product Owner.  
 
