@@ -227,7 +227,7 @@ Se trataron los siguientes puntos:
 ### Temas tratados 🗣️
 
 1. **Gestión de ramas en Git**  
-   - Se definió un proceso estructurado para la gestión de ramas, con rama principal *develop* y ramas específicas por requisito (REQ01, REQ05, etc.).  
+   - Se definió un proceso estructurado para la gestión de ramas, con rama principal *develop* y ramas específicas por requisito.  
    - Flujo de trabajo con actualización constante de ramas, commit único por tarea, merge controlado y fusión final a *main*.  
    - El proceso garantizó control eficiente, trazabilidad y colaboración.  
 
@@ -246,6 +246,6 @@ Se trataron los siguientes puntos:
 
 ### Conclusión ✅
 
-Se consolidaron las buenas prácticas en gestión de ramas y commits, fortaleciendo la coordinación entre desarrollo y gestión de tareas.
+Se consolidaron las prácticas de gestión de ramas y commits, fortaleciendo la coordinación entre desarrollo y gestión de tareas.
 
 ---
