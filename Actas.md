@@ -170,7 +170,7 @@ Se trataron los siguientes puntos:
 
 ---
 
-## Acta 5 – Reunión del 26 de octubre de 2025 📅
+## Acta 5 – Reunión del 29 de octubre de 2025 📅
 
 **Asistentes:**  
 - Pablo 👨‍💼  
