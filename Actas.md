@@ -249,3 +249,43 @@ Se trataron los siguientes puntos:
 Se consolidaron las prácticas de gestión de ramas y commits, fortaleciendo la coordinación entre desarrollo y gestión de tareas.
 
 ---
+
+## Acta 7 – Reunión del 12 de noviembre de 2025 📅
+
+**Fecha:** 12 de noviembre de 2025  
+**Hora:** 17:30 – 19:30  
+**Lugar:** Aula de trabajo en grupo / Reunión presencial  
+**Asistentes:**  
+- Pablo (Scrum Master) 👨‍💼  
+- Víctor (Developer) 💻  
+- Iván (Tech Lead) 🧑‍💻  
+- José Manuel (DevOps) 🔧  
+- Samuel (Product Owner) 📋  
+
+### Temas tratados 🗣️
+
+4. **Árbol de commits y merge correcto**  
+   - Se revisó el flujo de integración entre ramas de requisito y la rama *develop*.  
+   - Confirmado el uso de merge *non fast-forward* para mantener un historial claro y estructurado.  
+   - Validada la fusión final desde *develop* hacia *main* para garantizar estabilidad en la entrega.  
+
+5. **Uso de Smart Commits para imputación de tiempo y cambios de estado**  
+   - Se verificó el correcto uso de etiquetas #time, #comment y #done en los commits.  
+   - Jira actualiza automáticamente tiempos y estados, lo que facilita seguimiento y control.  
+   - Se acordó mantener este sistema en todos los futuros sprints.  
+
+6. **Uso de pull requests y ramas protegidas**  
+   - Confirmada la utilidad de los pull requests para revisión cruzada del código.  
+   - Se validó la configuración de ramas protegidas (*main* y *develop*) para evitar errores.  
+   - El equipo acordó continuar trabajando con este nivel de control y revisión.  
+
+### Tareas pendientes ⏳
+
+- Revisar de nuevo la configuración de ramas protegidas antes del siguiente sprint.  
+- Añadir documentación en Jira sobre el flujo de trabajo estándar del repositorio.  
+- Ajustar las reglas de revisión del pull request según necesidades del equipo.  
+
+### Conclusión de la reunión (actual) ✅
+
+La reunión concluye con la validación del proceso completo de integración en Git y su correcta sincronización con Jira.  
+El equipo confirma que las prácticas aplicadas —Smart Commits, ramas protegidas, pull requests y merges controlados— ofrecen un flujo de trabajo estable, seguro y totalmente trazable.
