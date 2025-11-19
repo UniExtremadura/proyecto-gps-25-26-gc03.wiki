@@ -116,9 +116,14 @@ Este informe muestra de manera visual la evolución del sprint, reflejando el av
 
 <img width="1400" height="500" alt="image" src="https://github.com/user-attachments/assets/bb943c6c-3ae7-4c4d-85cc-acba4eaa9807" />
 
-Y, además, también se puede observar la gráfica de tiempo esperado en el que se iba a completar el primer sprint y el tiempo en el que se ha realizado finalmente.
+Además, también se puede observar la gráfica de tiempo esperado en el que se iba a completar el primer sprint y el tiempo en el que se ha realizado finalmente.
 
 <img width="1400" height="500" alt="image" src="https://github.com/user-attachments/assets/3495687d-ddc4-43a4-b530-98f270bbf98f" />
+
+Por último, cabe destacar el diagrama de flujo acumulado, donde se puede observar lo que se lleva realizado, lo que se encuentra en progreso, lo que hay en revisión y lo que queda por hacer.
+
+<img width="1400" height="500" alt="image" src="https://github.com/user-attachments/assets/b8bf87c5-d4df-45ca-b7e3-f8577d5a610e" />
+
 
 
 
