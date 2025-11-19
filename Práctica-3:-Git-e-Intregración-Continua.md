@@ -91,14 +91,10 @@ El uso de Smart Commits resultó fundamental para mantener un control eficaz y a
 
 ## Uso de pull requests y ramas protegidas 🔐
 
-Para la realización de este punto se ha realizado la siguiente configuración en todas las ramas:
+Para la realización de este punto se ha realizado la siguiente configuración en las ramas main y develop del *Frontend*:
 
 
 <img width="730" height="710" alt="image" src="https://github.com/user-attachments/assets/726c71aa-ca78-4f29-a7a7-115f3182da06" />
-
-Pero nos ha surgido un problema que se puede observar a continuación.
-
-<img width="750" height="250" alt="image" src="https://github.com/user-attachments/assets/2f85de56-ec8e-4801-a303-29d1be00688d" />
 
 Nuestra idea principal es hacer uso de **pull request** y **ramas protegidas** para reforzar la calidad y seguridad del desarrollo.
 
@@ -107,6 +103,10 @@ Los pull requests nos permiten realizar revisiones de código antes de integrar 
 Asimismo, se configuran ramas protegidas para `main` y `develop`, impidiendo que se realicen commits directos sin revisión, lo que garantiza que solo código verificado y aprobado fuera fusionado.
 
 Estas medidas opcionales contribuyen a mejorar la estabilidad del proyecto *MusicFly* y a mantener un proceso de integración continuo y controlado.
+
+Solo hemos hecho esto en el frontend ya que para poder proteger las ramas era necesario ponerlo público y no queríamos hacerlo sobre los microservicios del backend por si surgía algún problema. El mensaje que nos daba era el siguiente:
+
+<img width="750" height="250" alt="image" src="https://github.com/user-attachments/assets/2f85de56-ec8e-4801-a303-29d1be00688d" />
 
 ## Informes de Jira 📊
 
