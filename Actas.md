@@ -285,7 +285,36 @@ Se consolidaron las prácticas de gestión de ramas y commits, fortaleciendo la 
 - Añadir documentación en Jira sobre el flujo de trabajo estándar del repositorio.  
 - Ajustar las reglas de revisión del pull request según necesidades del equipo.  
 
-### Conclusión de la reunión (actual) ✅
+### Conclusión ✅
 
 La reunión concluye con la validación del proceso completo de integración en Git y su correcta sincronización con Jira.  
 El equipo confirma que las prácticas aplicadas —Smart Commits, ramas protegidas, pull requests y merges controlados— ofrecen un flujo de trabajo estable, seguro y totalmente trazable.
+
+## Acta – Reunión del 19 de noviembre de 2025 📅
+
+**Fecha:** 19 de noviembre de 2025  
+**Hora:** 17:30 – 19:30  
+**Lugar:** Aula de trabajo en grupo / Reunión presencial  
+**Asistentes:**  
+- Pablo (Scrum Master) 👨‍💼  
+- Víctor (Developer) 💻  
+- Iván (Tech Lead) 🧑‍💻  
+- José Manuel (DevOps) 🔧  
+- Samuel (Product Owner) 📋  
+
+### Temas tratados 🗣️
+
+- Se plantearon diversas preguntas y dudas al profesor relacionadas con la práctica y el informe.  
+- Se resolvieron las dudas planteadas, aclarando puntos técnicos y de procedimiento.  
+- Se dedicó tiempo a mejorar y corregir algunos apartados del informe de la práctica, para asegurar mayor claridad y calidad.  
+
+### Tareas pendientes ⏳
+
+- Continuar con la elaboración y revisión final del informe.  
+- Aplicar las correcciones y mejoras sugeridas durante la reunión.  
+- Preparar los próximos pasos para la siguiente fase del proyecto.  
+
+### Conclusión ✅
+
+La sesión fue útil para aclarar dudas y mejorar la documentación de la práctica.
+
