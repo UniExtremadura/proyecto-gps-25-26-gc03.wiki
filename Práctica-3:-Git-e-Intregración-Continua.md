@@ -104,7 +104,7 @@ Asimismo, se configuran ramas protegidas para `main` y `develop`, impidiendo que
 
 Estas medidas opcionales contribuyen a mejorar la estabilidad del proyecto *MusicFly* y a mantener un proceso de integración continuo y controlado.
 
-Solo hemos hecho esto en el frontend ya que para poder proteger las ramas era necesario ponerlo público y no queríamos hacerlo sobre los microservicios del backend por si surgía algún problema. El mensaje que nos daba era el siguiente:
+Solo hemos realizado esto en el frontend ya que para poder proteger las ramas era necesario ponerlo público y no queríamos hacerlo sobre los microservicios del backend por si surgía algún problema. El mensaje que nos daba era el siguiente:
 
 <img width="750" height="250" alt="image" src="https://github.com/user-attachments/assets/2f85de56-ec8e-4801-a303-29d1be00688d" />
 
