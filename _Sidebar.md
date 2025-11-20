@@ -10,5 +10,5 @@
 * ✅ [GPS] Realización de la práctica 0: Team Charter. 
 * ✅ [GPS] Realización de la práctica 1: Proceso de Backlog.
 * ✅ [GPS] Realización de la práctica 2: Informe de Jira.
-* ✅ [GPS] Realización de la práctica 3: Git e Interacción Continua.
+* ✅ [GPS] Realización de la práctica 3: Git e Integración Continua.
 
