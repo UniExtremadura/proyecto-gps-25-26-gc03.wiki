@@ -42,7 +42,7 @@ El equipo de trabajo está compuesto por cinco miembros con roles definidos seg�
 
 **Tecnologías previstas:**
 
-- **Frontend:** Angular + TailwindCSS  
+- **Frontend:** React + Vite + TailwindCSS  
 - **Backend:** Spring Boot + REST API  
 - **Base de datos:** MySQL  
 - **Infraestructura:** Docker + AWS  
