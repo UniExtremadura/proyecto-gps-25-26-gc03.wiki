@@ -11,7 +11,7 @@ Para gestionar la conexión con el repositorio original (perteneciente a la `Uni
 * El **repositorio original** del proyecto sirvió como base para el análisis de código: [UniExtremadura/proyecto-gps-25-26-gc03-frontend](https://github.com/UniExtremadura/proyecto-gps-25-26-gc03-frontend)
 * El **fork creado** es la fuente donde se han aplicado y probado todos los cambios derivados de los hallazgos de Sonar: [pavilla13/proyecto-gps-25-26-gc03-frontend](https://github.com/pavilla13/proyecto-gps-25-26-gc03-frontend)
 
-Una vez que este *fork* se conecte al flujo de integración continua mediante **GitHub Actions**, se mostrará el resultado del análisis y las métricas de calidad actualizadas. Inicialmente vemos este primer resumen de la rama con la que estamos trabajando:
+Una vez que este *fork* se conecte al flujo de integración continua mediante **GitHub Actions**, se mostrará el resultado del análisis y las métricas de calidad actualizadas. Inicialmente, vemos este primer resumen de la rama con la que estamos trabajando:
 
 ![captura_inicio](https://github.com/user-attachments/assets/1401870f-8b1a-4a74-a573-0f0cbafbe355)
 
