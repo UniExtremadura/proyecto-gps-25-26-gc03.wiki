@@ -66,7 +66,7 @@ Se ha eliminado el envoltorio `@ApiResponses` y se han declarado las anotaciones
 
 ## Resolución de las Incidencias
 
-Tras aplicar las refactorizaciones descritas anteriormente y subir los cambios al repositorio (`push`), SonarCloud ha ejecutado un nuevo análisis sobre la rama principal (`main`).
+Tras aplicar las refactorizaciones descritas anteriormente y subir los cambios al repositorio (`push`), SonarCloud ha ejecutado un nuevo análisis sobre la rama.
 
 Como se puede observar en el panel de control del proyecto **musicfly-estadisticas**, el resultado ha sido exitoso:
 
