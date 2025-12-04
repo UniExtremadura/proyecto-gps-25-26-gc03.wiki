@@ -14,5 +14,6 @@
 * Práctica 4: Sonar.
     * [Samuel Soto Paredes](https://github.com/UniExtremadura/proyecto-gps-25-26-gc03/wiki/Practica-4-%E2%80%90-Samuel-Soto-Paredes)
     * [Iván López García](https://github.com/UniExtremadura/proyecto-gps-25-26-gc03/wiki/Pr%C3%A1ctica-4-%E2%80%90-Iv%C3%A1n-L%C3%B3pez-Garc%C3%ADa)
+    * [Pablo Alonso Villa](https://github.com/UniExtremadura/proyecto-gps-25-26-gc03/wiki/Pr%C3%A1ctica-4-%E2%80%90-Pablo-Alonso-Villa)
 
 
