@@ -19,7 +19,7 @@ Una vez que este *fork* se conecte al flujo de integración continua mediante **
 
 ## 🔍 Detalle de las Resoluciones
 
-A continuación se documentan las correcciones específicas aplicadas al código fuente para resolver los *Code Smells* detectados. Estas mejoras se han centrado en la estandarización del código hacia **ES2015+ (ES6)** y la mejora de la legibilidad semántica.
+A continuación, se documentan las correcciones específicas aplicadas al código fuente para resolver los *Code Smells* detectados. Estas mejoras se han centrado en la estandarización del código hacia **ES2015+ (ES6)** y la mejora de la legibilidad semántica.
 
 ### 1. Estandarización de `parseInt` (Reliability & Consistency)
 
