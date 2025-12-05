@@ -91,8 +91,28 @@ Se elimina ese `import` duplicado.
 
 <img width="870" height="160" alt="incidencia4" src="https://github.com/user-attachments/assets/a20a025c-9c7b-43ad-bc0c-8d7fca3d0fa1" />
 
-* Regla: Stream.toList() should be used instead of Collectors.toList(). (Se debe usar Stream.toList() en lugar de collect(Collectors.toList())
+* **Regla**: _`Stream.toList()` should be used instead of `Collectors.toList()`_. (Se debe usar `Stream.toList()` en lugar de `collect(Collectors.toList()`)
 
-* Descripción del problema: El código está utilizando la sintaxis antigua collect(Collectors.toList()), la cual es más verbosa y genera listas modificables. Para optimizarlo en Java 16 o superior, se debe reemplazar por Stream.toList(), ya que este método es más conciso y retorna una lista inmutable, garantizando así una mayor limpieza en el código y protegiendo la integridad de los datos devueltos por el servicio. Este problema se tiene en los métodos getAllArtists, getTopTrendingArtists y getArtistsByName.
+* **Descripción del problema**: El código está utilizando la sintaxis antigua `collect(Collectors.toList())`, la cual es más verbosa y genera listas modificables. Para optimizarlo en Java 16 o superior, se debe reemplazar por `Stream.toList()`, ya que este método es más conciso y retorna una lista inmutable, garantizando así una mayor limpieza en el código y protegiendo la integridad de los datos devueltos por el servicio. Este problema se tiene en los métodos `getAllArtists`, `getTopTrendingArtists` y `getArtistsByName`.
 
-* Ubicación: src/main/java/com/musicfly/backend/services/ArtistService.java
+* **Ubicación**: `src/main/java/com/musicfly/backend/services/ArtistService.java`
+
+<img width="450" height="125" alt="4error" src="https://github.com/user-attachments/assets/67dc2627-7427-4304-bcc7-41a46525d847" />
+
+**Solución realizada**:
+
+<img width="450" height="125" alt="4solucion" src="https://github.com/user-attachments/assets/7169fe27-641f-4515-bbe8-86bdcdb7242d" />
+
+---
+
+# Resultado tras la resolución de las incidencias
+
+Tras la sincronización con el repositorio remoto, el análisis automatizado de SonarCloud sobre el proyecto **Users-Microservice** ha concluido con el estado **Passed**.
+
+El desglose de la "Latest Activity" valida la calidad de la entrega con las siguientes métricas:
+
+* **Corrección de Errores**: Se han subsanado exitosamente **10 incidencias**(Fixed Issues) que existían previamente en la rama principal.
+
+* **Estabilidad del Código**: El reporte confirma que no se ha inyectado nueva deuda técnica, marcando **0 New Issues** tras la refactorización.
+
+* **Variación de Código**: El resultado da un aumento neto de solo **+1 línea de código**, lo que ha sido suficiente para mejorar la salud general del proyecto sin inflar su tamaño.
