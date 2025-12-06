@@ -1,4 +1,4 @@
-# Trabajo 4: Análisis y Mejora de Calidad con SonarCloud
+# Práctica 4: Análisis y Mejora de Calidad con SonarCloud
 
 ## 1. Información del Proyecto
 Este documento detalla el proceso de análisis estático de código y la resolución de incidencias detectadas mediante la herramienta SonarCloud.
