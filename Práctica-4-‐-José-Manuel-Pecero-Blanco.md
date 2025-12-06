@@ -116,3 +116,6 @@ El desglose de la "Latest Activity" valida la calidad de la entrega con las sigu
 * **Estabilidad del Código**: El reporte confirma que no se ha inyectado nueva deuda técnica, marcando **0 New Issues** tras la refactorización.
 
 * **Variación de Código**: El resultado da un aumento neto de solo **+1 línea de código**, lo que ha sido suficiente para mejorar la salud general del proyecto sin inflar su tamaño.
+
+<img width="720" height="631" alt="incidencias_resultado" src="https://github.com/user-attachments/assets/35e3e45f-a55c-412b-b2d6-6522e20bf752" />
+
