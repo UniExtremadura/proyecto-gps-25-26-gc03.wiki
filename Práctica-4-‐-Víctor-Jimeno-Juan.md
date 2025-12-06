@@ -76,11 +76,11 @@ A continuación se documentan las 4 incidencias seleccionadas y resueltas siguie
 Tras resolver las incidencias y ejecutar el nuevo análisis, se observa la mejora en la calidad del software.
 <img width="1316" height="245" alt="Final" src="https://github.com/user-attachments/assets/85bfbb9e-498f-4574-b5fc-bcbd6fae9856" />
 
-### Gráfica de Actividad (Activity)
+### Gráfica de Evolución (Evolution)
 <img width="384" height="359" alt="Grafica" src="https://github.com/user-attachments/assets/64a5aad3-5c07-408d-a8cf-2d288dadc566" />
 
 * **Descripción de la mejora:**
-    Como se observa en la gráfica de *Activity* de SonarCloud, la calidad ha mejorado al reducir 6 Code Smells/Bugs.
+    Como se observa en la gráfica de *Evolution* de SonarCloud, la calidad ha mejorado al reducir 6 Code Smells/Bugs.
 
 ---
 
